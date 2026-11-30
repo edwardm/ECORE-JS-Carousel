@@ -1,4 +1,4 @@
-/* jshint esversion: 6 */
+import "../sass/main.scss";
 
 /* to-do - need to refactor */
 
@@ -74,7 +74,7 @@ window.onload = function () {
         galleryControls[0].appendChild(galleryPageItem);
 
         // pagination clicks
-        paginationClick = function () {
+        const paginationClick = function () {
             // remove all actives
             for (let i = 0; i < galleryCount; i++) {
                 galleryPageItem = document.getElementsByClassName(
@@ -175,7 +175,7 @@ window.onload = function () {
     }
     pagerArrowChecking();
 
-    galleryPrevClick = function () {
+    const galleryPrevClick = function () {
         console.log("galleryPrev clicked prevIndex: " + activeIndex);
 
         activeIndex--; // previous so minus one
@@ -186,7 +186,7 @@ window.onload = function () {
     };
     galleryPrev.addEventListener("click", galleryPrevClick);
 
-    galleryNextClick = function () {
+    const galleryNextClick = function () {
         console.log("galleryNext clicked prevIndex: " + activeIndex);
 
         activeIndex++; // next so add one
