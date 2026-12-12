@@ -7,4 +7,5 @@ test/coverage
 .DS_Store
 ._*
 .Spotlight-V100
-.Trashesdist
+.Trashes
+dist

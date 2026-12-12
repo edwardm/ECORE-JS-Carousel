@@ -1,4 +1,4 @@
-import "../sass/main.scss";
+import "../styles/global.css";
 
 /* to-do - need to refactor */
 

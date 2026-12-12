@@ -7,10 +7,5 @@ export default defineConfig({
 		outDir: '../dist',
 		emptyOutDir: true,
 		sourcemap: true
-	},
-	css: {
-		preprocessorOptions: {
-			scss: { silenceDeprecations: ['import'] }
-		}
 	}
 });

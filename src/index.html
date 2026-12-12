@@ -1,31 +1,65 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" data-theme="dark">
 
 <head>
 	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<title>ECORE-JS-Carousel</title>
 	<meta name="description" content="ECORE-JS-Carousel | This yet another javascript carousel plugin.">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<script>
+		try {
+			var t = localStorage.getItem('portfolio-theme');
+			document.documentElement.dataset.theme = t === 'light' ? 'light' : 'dark';
+		} catch (e) {}
+	</script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@100;400;500;700&family=Inter:wght@300;400;500;600&family=Michroma&display=swap" rel="stylesheet">
 </head>
 
-<body>
-	<h1>ECORE-JS-Carousel</h1>
+<body class="portfolio-home">
+	<main class="page-shell">
+		<section class="portfolio-card" aria-label="ECORE JS Carousel demo">
+			<aside class="sidebar">
+				<div class="logo-tile"><p class="name">ECORE <span class="surname">Carousel</span></p></div>
+				<div class="sidebar-copy">
+					<h2>Features</h2>
+					<ul class="feature-list">
+						<li>Pagination updates as items are added</li>
+						<li>Arrows grey out at the ends</li>
+					</ul>
+				</div>
+				<div class="contact-links">
+					<button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+						<svg class="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" /></svg>
+						<svg class="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" /></svg>
+					</button>
+				</div>
+			</aside>
 
-	<div class="gallery">
-		<div class="gallery-container">
-			<!-- Add your gallery items here with this provided class name -->
-			<img class="gallery-item" src="img/1.svg">
-			<img class="gallery-item" src="img/2.svg">
-			<img class="gallery-item" src="img/3.svg">
-			<img class="gallery-item" src="img/4.svg">
-			<img class="gallery-item" src="img/5.svg">
-		</div>
-		<!-- The gallery controls render inside this div -->
-		<div class="gallery-controls"></div>
-	</div>
+			<article class="work-panel">
+				<header class="work-header">
+					<h1>ECORE-JS-Carousel</h1>
+				</header>
+				<p class="work-introduction">Yet another JavaScript carousel plugin.</p>
 
-	<!-- Scripts -->
+				<div class="gallery">
+					<div class="gallery-container">
+						<!-- Add your gallery items here with this provided class name -->
+						<img class="gallery-item" src="img/1.svg" alt="Slide 1">
+						<img class="gallery-item" src="img/2.svg" alt="Slide 2">
+						<img class="gallery-item" src="img/3.svg" alt="Slide 3">
+						<img class="gallery-item" src="img/4.svg" alt="Slide 4">
+						<img class="gallery-item" src="img/5.svg" alt="Slide 5">
+					</div>
+					<!-- The gallery controls render inside this div -->
+					<div class="gallery-controls"></div>
+				</div>
+			</article>
+		</section>
+	</main>
+
+	<script type="module" src="./js/theme.js"></script>
 	<script type="module" src="./js/ecore-carousel.js"></script>
 </body>
 
